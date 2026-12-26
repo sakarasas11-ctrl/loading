@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loading</title>
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="back"></div>
+<div id="shade"></div>
+
+<div id="head">
+	<img id="logo" src="img/logo.png" alt="">
+	<div id="name"></div>
+	<div id="info">
+		<span class="cell" id="c-players"><b></b><i></i></span>
+		<span class="cell" id="c-map"><b></b><i></i></span>
+		<span class="cell" id="c-mode"><b></b><i></i></span>
+		<span class="cell" id="c-wiped"><b></b><i></i></span>
+	</div>
+</div>
+
+<div id="tip">
+	<svg viewBox="0 0 24 24"><path d="M13 9h-2V7h2m0 10h-2v-6h2m-1-9A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2z"/></svg>
+	<div id="tiptext"></div>
+</div>
+
+<div id="load">
+	<div id="state"></div>
+	<div id="stateinfo"></div>
+</div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
